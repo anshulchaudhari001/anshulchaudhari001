@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Anshul Choudhari — Full-Stack Developer">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e5e9f0" stroke-width="0.7"/>
+    </pattern>
+    <radialGradient id="glow" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="14" fill="#ffffff"/>
+  <rect width="1200" height="280" rx="14" fill="url(#grid)" opacity="0.8"/>
+  <rect width="1200" height="280" rx="14" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.5" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Subtle right-side 1px alignment crosshair motif -->
+  <g stroke="#d0d7de" stroke-width="1" fill="none">
+    <line x1="980" y1="54" x2="1136" y2="54"/>
+    <line x1="1058" y1="24" x2="1058" y2="210"/>
+    <circle cx="1058" cy="118" r="54" stroke-dasharray="3 5"/>
+    <circle cx="1058" cy="118" r="22" stroke="#0969da" stroke-opacity="0.5"/>
+    <circle cx="1058" cy="118" r="3" fill="#0969da" stroke="none"/>
+  </g>
+  <text x="1070" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8c959f" letter-spacing="1">1px aligned</text>
+
+  <!-- Typography -->
+  <text x="64" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500" fill="#0969da" letter-spacing="2.2">ANSHUL CHOUDHARI  ·  FULL-STACK DEVELOPER</text>
+
+  <text x="64" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#1f2328" letter-spacing="-1.2">Productivity tools, MERN</text>
+  <text x="64" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#57606a" letter-spacing="-1.2">&amp; scalable backend systems.</text>
+
+  <text x="64" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#57606a">Responsive web apps · MongoDB · Express · React · Node.js · Java</text>
+</svg>
