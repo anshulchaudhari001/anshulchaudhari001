@@ -206,7 +206,7 @@ Full-Stack Developer passionate about building **productivity tools** and **resp
 </div>
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/anshulchaudhari001" width="90%" alt="GitHub Contribution Chart" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshulchaudhari001&theme=github_dark" width="90%" alt="Contribution Graph" />
 </div>
 
 ---
