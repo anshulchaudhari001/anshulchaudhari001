@@ -206,7 +206,7 @@ Full-Stack Developer passionate about building **productivity tools** and **resp
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anshulchaudhari001&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true" width="96%" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/58a6ff/anshulchaudhari001" width="90%" alt="GitHub Contribution Chart" />
 </div>
 
 ---
