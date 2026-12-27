@@ -27,11 +27,9 @@
 
 ## About Me
 
-* **Current Focus** : Full-Stack Developer building **[SettleHub](https://github.com/IET-Project-Team/SettleHub)** (with IET Project Team) and **[DevTrack](https://github.com/anshulchaudhari001/DevTrack-Project)**.
-* **Availability** : Open to full-stack &amp; software engineering opportunities. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/anshul-choudhari-aa1046230/) or Email (**[anshulchaudhari97@gmail.com](mailto:anshulchaudhari97@gmail.com)**).
-* **Core Stack** : **MERN** (MongoDB, Express, React, Node.js), **Next.js / TypeScript**, and **Java / Spring Boot 3** backed by **MySQL &amp; PostgreSQL**.
-* **Featured Projects** : Full-stack web apps, productivity dashboards &amp; AI-assisted resume tooling — explore live builds on **[Portfolio](https://portfolio-coral-eight-79.vercel.app/)**, **[DevTrack](https://dev-track-project.vercel.app)**, and **[ATS Resume Maker](https://github.com/anshulchaudhari001/ATS-Friendly-Resume-Maker)**.
-* **Currently Learning** : Going deep into **AI**, **Cloud Deployment**, **Distributed Systems**, and **System Design**.
+* **Role &amp; Focus** : Full-Stack Developer building **productivity tools**, **responsive web apps**, and **scalable backend APIs** with **MERN**, **Next.js / TypeScript**, and **Java / Spring Boot 3**.
+* **Availability** : Open to full-stack &amp; software engineering roles. Reach me via [LinkedIn](https://www.linkedin.com/in/anshul-choudhari-aa1046230/) or Email (**[anshulchaudhari97@gmail.com](mailto:anshulchaudhari97@gmail.com)**).
+* **Currently Exploring** : Deep dive into **AI**, **Cloud Deployment**, **Distributed Systems**, and **System Design**.
 * **Open to Collaborate** : Full-stack **MERN / Spring Boot** products, **microservices architecture**, and **open-source developer tooling**.
 * **Ask Me About** : `React.js` · `Next.js` · `Node.js` · `Express` · `MongoDB` · `Spring Boot` · `Java` · `C++` · `Responsive UI`
 * **Fun Fact** : *I can spend hours debugging a CSS layout issue just to fix a `1px` alignment shift.*
@@ -47,7 +45,7 @@
         <a href="https://github.com/IET-Project-Team/SettleHub">SettleHub</a>
       </h3>
       <p align="center">
-        Full-stack relocation platform with PG/room finder, roommate compatibility scoring (0–100%), move-out bundle marketplace, starter checklist &amp; admin panel.
+        <strong>6-module</strong> relocation platform (with IET Project Team): JWT auth, PG/room finder, <strong>0–100%</strong> roommate compatibility score, move-out bundle marketplace, starter checklist &amp; admin dashboard.
       </p>
       <p align="center">
         <img src="https://badgen.net/badge/Spring%20Boot/3.x/1f6feb?labelColor=161b22" alt="Spring Boot 3" />
@@ -66,7 +64,7 @@
         <a href="https://github.com/anshulchaudhari001/DevTrack-Project">DevTrack</a>
       </h3>
       <p align="center">
-        Full-stack MERN dashboard to manage tasks, track deep-work sessions, analyze productivity metrics, and monitor GitHub activity in one interface.
+        Unified MERN developer productivity dashboard combining <strong>task management</strong>, <strong>deep-work session tracking</strong>, productivity analytics, and live GitHub activity monitoring.
       </p>
       <p align="center">
         <img src="https://badgen.net/badge/Stack/MERN/1f6feb?labelColor=161b22" alt="MERN" />
@@ -89,7 +87,7 @@
         <a href="https://github.com/anshulchaudhari001/ATS-Friendly-Resume-Maker">ATS Resume Maker</a>
       </h3>
       <p align="center">
-        Resume builder &amp; optimizer with weighted JD keyword scoring (70/30), synonym matching, PDF/DOCX parsing, JD scraping, and AI bullet rewriting.
+        Resume optimizer featuring <strong>70/30 weighted JD keyword scoring</strong>, synonym awareness, <strong>PDF/DOCX</strong> parsing, job-URL scraping, and optional AI bullet rewriting.
       </p>
       <p align="center">
         <img src="https://badgen.net/badge/Lang/JavaScript/1f6feb?labelColor=161b22" alt="JavaScript" />
@@ -107,7 +105,7 @@
         <a href="https://github.com/anshulchaudhari001/Flyora-Aerospace">Flyora Aerospace</a>
       </h3>
       <p align="center">
-        Modern responsive website for an aircraft parts manufacturing company featuring 3D animations, video backgrounds, and interactive elements.
+        Modern responsive showcase for an aircraft parts manufacturer with <strong>3D animations</strong>, video backgrounds, and interactive product sections.
       </p>
       <p align="center">
         <img src="https://badgen.net/badge/Web/HTML5%20%26%20CSS3/1f6feb?labelColor=161b22" alt="HTML5 & CSS3" />
@@ -132,10 +130,7 @@
 
 <hr>
 
-<details>
-<summary><b>My Tech Stack</b></summary>
-
-<br />
+## Tech Stack
 
 <p align="center">
   <picture>
@@ -145,74 +140,38 @@
   </picture>
 </p>
 
-### Programming Languages
-
-![Java](https://badgen.net/badge/Language/Java/ED8B00?labelColor=0d1117)
-![JavaScript](https://badgen.net/badge/Language/JavaScript/F7DF1E?labelColor=0d1117)
-![TypeScript](https://badgen.net/badge/Language/TypeScript/3178C6?labelColor=0d1117)
-![Python](https://badgen.net/badge/Language/Python/3776AB?labelColor=0d1117)
-![C](https://badgen.net/badge/Language/C/6E7681?labelColor=0d1117)
-![C++](https://badgen.net/badge/Language/C++/00599C?labelColor=0d1117)
-
-### Technologies &amp; Frameworks
-
-![React](https://badgen.net/badge/Frontend/React.js/1f6feb?labelColor=0d1117)
-![Next.js](https://badgen.net/badge/Frontend/Next.js/30363d?labelColor=0d1117)
-![Tailwind CSS](https://badgen.net/badge/Frontend/Tailwind%20CSS/06B6D4?labelColor=0d1117)
-![HTML5](https://badgen.net/badge/Frontend/HTML5/E34F26?labelColor=0d1117)
-![CSS3](https://badgen.net/badge/Frontend/CSS3/1572B6?labelColor=0d1117)
-![Bootstrap](https://badgen.net/badge/Frontend/Bootstrap/7952B3?labelColor=0d1117)
-![Spring Boot 3](https://badgen.net/badge/Backend/Spring%20Boot%203/6DB33F?labelColor=0d1117)
-![Spring Security](https://badgen.net/badge/Backend/Spring%20Security/6DB33F?labelColor=0d1117)
-![Node.js](https://badgen.net/badge/Backend/Node.js/339933?labelColor=0d1117)
-![Express.js](https://badgen.net/badge/Backend/Express.js/30363d?labelColor=0d1117)
-![MySQL](https://badgen.net/badge/Database/MySQL/4479A1?labelColor=0d1117)
-![MongoDB](https://badgen.net/badge/Database/MongoDB/47A248?labelColor=0d1117)
-![PostgreSQL](https://badgen.net/badge/Database/PostgreSQL/4169E1?labelColor=0d1117)
-
-### Dev Tools &amp; Platforms
-
-![AWS](https://badgen.net/badge/Cloud/AWS/FF9900?labelColor=0d1117)
-![Docker](https://badgen.net/badge/DevOps/Docker/2496ED?labelColor=0d1117)
-![Kubernetes](https://badgen.net/badge/DevOps/Kubernetes/326CE5?labelColor=0d1117)
-![Linux](https://badgen.net/badge/OS/Linux/FCC624?labelColor=0d1117)
-![Git](https://badgen.net/badge/VCS/Git/F05032?labelColor=0d1117)
-![Postman](https://badgen.net/badge/API/Postman/FF6C37?labelColor=0d1117)
-
-</details>
+<table width="100%">
+  <tr>
+    <td width="24%"><strong>Languages</strong></td>
+    <td>Java · JavaScript · TypeScript · Python · C · C++</td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>React.js · Next.js · Tailwind CSS · HTML5 · CSS3 · Bootstrap</td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>Spring Boot 3 · Spring Security · JWT · Node.js · Express.js</td>
+  </tr>
+  <tr>
+    <td><strong>Databases</strong></td>
+    <td>MySQL · MongoDB · PostgreSQL</td>
+  </tr>
+  <tr>
+    <td><strong>Cloud, DevOps &amp; Tools</strong></td>
+    <td>AWS · Docker · Kubernetes · Linux · Git · Postman</td>
+  </tr>
+</table>
 
 <hr>
 
-<details>
-<summary><b>Open Source Experiences</b></summary>
-
-<br />
-
-<details>
-<summary><b>IET Project Team — SettleHub [Full-Stack Contributor]</b></summary>
-<br />
-Collaborating with the IET Project Team on <a href="https://github.com/IET-Project-Team/SettleHub"><b>SettleHub</b></a> — a full-stack relocation platform built with Java Spring Boot 3, Spring Security/JWT, React (Vite), and MySQL 8.
-</details>
-
-<!-- Add future open-source / internship / hackathon badges here:
-<details>
-<summary>Program Name [Role]</summary>
-<br />
-<img width="100%" src="YOUR_CERTIFICATE_OR_BADGE_IMAGE_URL" alt="Program Name" />
-</details>
--->
-
-</details>
-
-<hr>
-
-### My GitHub &amp; GitRoll Stats
+## GitHub Stats
 
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
       <img
-        src="https://github-readme-stats-plum-one-24.vercel.app/api/top-langs/?username=anshulchaudhari001&hide=html,css&layout=compact&theme=highcontrast"
+        src="https://github-readme-stats-plum-one-24.vercel.app/api/top-langs/?username=anshulchaudhari001&hide=html,css&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9"
         alt="Top Languages"
         width="100%"
       />
@@ -228,7 +187,7 @@ Collaborating with the IET Project Team on <a href="https://github.com/IET-Proje
   <tr>
     <td width="50%" valign="top">
       <img
-        src="https://github-readme-stats-plum-one-24.vercel.app/api?username=anshulchaudhari001&show_icons=true&include_all_commits=true&theme=highcontrast"
+        src="https://github-readme-stats-plum-one-24.vercel.app/api?username=anshulchaudhari001&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9"
         alt="GitHub Stats"
         width="100%"
       />
@@ -236,33 +195,20 @@ Collaborating with the IET Project Team on <a href="https://github.com/IET-Proje
     <td width="50%" valign="top">
       <img
         src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshulchaudhari001&theme=github_dark"
-        alt="Profile Details"
+        alt="Contribution Overview"
         width="100%"
       />
     </td>
   </tr>
 </table>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="100%" align="center" valign="middle">
-      <a href="https://git.io/streak-stats">
-        <img src="https://streak-stats.demolab.com/?user=anshulchaudhari001&theme=highcontrast" alt="GitHub Streak" />
-      </a>
-    </td>
-    <!-- Once you create a GitRoll profile, change width="100%" above to width="50%" and uncomment below:
-    <td width="50%" align="center" valign="middle">
-      <a href="https://gitroll.io/profile/YOUR_GITROLL_ID" target="_blank">
-        <img src="https://gitroll.io/api/badges/profiles/v1/YOUR_GITROLL_ID?theme=dark" alt="GitRoll Profile Badge" />
-      </a>
-    </td>
-    -->
-  </tr>
-</table>
-
 <p align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/anshulchaudhari001" alt="GitHub Contribution Heatmap" width="100%" />
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=anshulchaudhari001&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681" alt="GitHub Streak" />
+  </a>
 </p>
+
+<!-- Once you create a GitRoll profile, add it next to the streak card inside a 2-column table using your own GitRoll ID. -->
 
 <br />
 
