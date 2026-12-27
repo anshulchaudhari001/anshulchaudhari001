@@ -4,7 +4,6 @@
 
   <br /><br />
 
-  <!-- Action Bar (badgen.net — instant CDN) -->
   <p>
     <a href="https://portfolio-coral-eight-79.vercel.app/" target="_blank">
       <img src="https://badgen.net/badge/Portfolio/Live/1f6feb?labelColor=0d1117&scale=1.15" alt="Portfolio" />
@@ -28,19 +27,16 @@
 
 ## About Me
 
-Full-Stack Developer building **productivity tools**, **responsive web applications**, and **reliable backend systems** with **MERN (MongoDB, Express, React, Node.js)**, **Next.js**, and **Java / Spring Boot**.
+* **Current Focus** : Full-Stack Developer building **[SettleHub](https://github.com/IET-Project-Team/SettleHub)** (with IET Project Team) and **[DevTrack](https://github.com/anshulchaudhari001/DevTrack-Project)**.
+* **Availability** : Open to full-stack &amp; software engineering opportunities. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/anshul-choudhari-aa1046230/) or Email (**[anshulchaudhari97@gmail.com](mailto:anshulchaudhari97@gmail.com)**).
+* **Core Stack** : **MERN** (MongoDB, Express, React, Node.js), **Next.js / TypeScript**, and **Java / Spring Boot 3** backed by **MySQL &amp; PostgreSQL**.
+* **Featured Projects** : Full-stack web apps, productivity dashboards &amp; AI-assisted resume tooling — explore live builds on **[Portfolio](https://portfolio-coral-eight-79.vercel.app/)**, **[DevTrack](https://dev-track-project.vercel.app)**, and **[ATS Resume Maker](https://github.com/anshulchaudhari001/ATS-Friendly-Resume-Maker)**.
+* **Currently Learning** : Going deep into **AI**, **Cloud Deployment**, **Distributed Systems**, and **System Design**.
+* **Open to Collaborate** : Full-stack **MERN / Spring Boot** products, **microservices architecture**, and **open-source developer tooling**.
+* **Ask Me About** : `React.js` · `Next.js` · `Node.js` · `Express` · `MongoDB` · `Spring Boot` · `Java` · `C++` · `Responsive UI`
+* **Fun Fact** : *I can spend hours debugging a CSS layout issue just to fix a `1px` alignment shift.*
 
-| | Focus Area |
-| :--- | :--- |
-| **Currently Building** | [**SettleHub**](https://github.com/IET-Project-Team/SettleHub) (with IET Project Team) & [**DevTrack**](https://github.com/anshulchaudhari001/DevTrack-Project) |
-| **Currently Learning** | Deep Dive in **AI**, **Cloud Deployment**, **Distributed Systems**, and **System Design** |
-| **Open to Collaborate** | Full-stack **MERN / Spring Boot** web applications & **open-source developer tooling** |
-| **Looking to Discuss** | Advanced microservices architecture & backend performance tuning in **Java / Node.js** |
-| **Ask Me About** | `React.js` `Next.js` `Node.js` `Express` `MongoDB` `Spring Boot` `Java` `C++` |
-| **Reach Me At** | [`anshulchaudhari97@gmail.com`](mailto:anshulchaudhari97@gmail.com) |
-| **Fun Fact** | *I can spend hours debugging a CSS layout issue just to fix a 1px alignment shift.* |
-
-<br />
+<hr>
 
 ## Featured Projects
 
@@ -134,73 +130,138 @@ Full-Stack Developer building **productivity tools**, **responsive web applicati
   <a href="https://github.com/anshulchaudhari001?tab=repositories">All Repositories ↗</a>
 </p>
 
-<br />
+<hr>
 
-## Tech Stack
+<details>
+<summary><b>My Tech Stack</b></summary>
+
+<br />
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,js,ts,python,c,cpp,react,nextjs,tailwind,html,css,bootstrap,nodejs,express,mongodb,mysql,postgres,aws,docker,kubernetes,linux,git,postman&perline=12&theme=dark">
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,js,ts,python,c,cpp,react,nextjs,tailwind,html,css,bootstrap,nodejs,express,mongodb,mysql,postgres,aws,docker,kubernetes,linux,git,postman&perline=12&theme=light">
-    <img src="https://skillicons.dev/icons?i=java,spring,js,ts,python,c,cpp,react,nextjs,tailwind,html,css,bootstrap,nodejs,express,mongodb,mysql,postgres,aws,docker,kubernetes,linux,git,postman&perline=12&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=java,spring,js,ts,python,c,cpp,react,nextjs,tailwind,html,css,bootstrap,nodejs,express,mongodb,mysql,postgres,aws,docker,kubernetes,linux,git,postman&perline=12&theme=dark" alt="Tech Stack Icons" />
   </picture>
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="24%"><strong>Languages</strong></td>
-    <td>Java · JavaScript · TypeScript · Python · C · C++</td>
-  </tr>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>React.js · Next.js · Tailwind CSS · HTML5 · CSS3 · Bootstrap</td>
-  </tr>
-  <tr>
-    <td><strong>Backend</strong></td>
-    <td>Spring Boot 3 · Spring Security · JWT · Node.js · Express.js</td>
-  </tr>
-  <tr>
-    <td><strong>Databases</strong></td>
-    <td>MySQL · MongoDB · PostgreSQL</td>
-  </tr>
-  <tr>
-    <td><strong>Cloud, DevOps &amp; Tools</strong></td>
-    <td>AWS · Docker · Kubernetes · Linux · Git · Postman</td>
-  </tr>
-</table>
+### Programming Languages
+
+![Java](https://badgen.net/badge/Language/Java/ED8B00?labelColor=0d1117)
+![JavaScript](https://badgen.net/badge/Language/JavaScript/F7DF1E?labelColor=0d1117)
+![TypeScript](https://badgen.net/badge/Language/TypeScript/3178C6?labelColor=0d1117)
+![Python](https://badgen.net/badge/Language/Python/3776AB?labelColor=0d1117)
+![C](https://badgen.net/badge/Language/C/6E7681?labelColor=0d1117)
+![C++](https://badgen.net/badge/Language/C++/00599C?labelColor=0d1117)
+
+### Technologies &amp; Frameworks
+
+![React](https://badgen.net/badge/Frontend/React.js/1f6feb?labelColor=0d1117)
+![Next.js](https://badgen.net/badge/Frontend/Next.js/30363d?labelColor=0d1117)
+![Tailwind CSS](https://badgen.net/badge/Frontend/Tailwind%20CSS/06B6D4?labelColor=0d1117)
+![HTML5](https://badgen.net/badge/Frontend/HTML5/E34F26?labelColor=0d1117)
+![CSS3](https://badgen.net/badge/Frontend/CSS3/1572B6?labelColor=0d1117)
+![Bootstrap](https://badgen.net/badge/Frontend/Bootstrap/7952B3?labelColor=0d1117)
+![Spring Boot 3](https://badgen.net/badge/Backend/Spring%20Boot%203/6DB33F?labelColor=0d1117)
+![Spring Security](https://badgen.net/badge/Backend/Spring%20Security/6DB33F?labelColor=0d1117)
+![Node.js](https://badgen.net/badge/Backend/Node.js/339933?labelColor=0d1117)
+![Express.js](https://badgen.net/badge/Backend/Express.js/30363d?labelColor=0d1117)
+![MySQL](https://badgen.net/badge/Database/MySQL/4479A1?labelColor=0d1117)
+![MongoDB](https://badgen.net/badge/Database/MongoDB/47A248?labelColor=0d1117)
+![PostgreSQL](https://badgen.net/badge/Database/PostgreSQL/4169E1?labelColor=0d1117)
+
+### Dev Tools &amp; Platforms
+
+![AWS](https://badgen.net/badge/Cloud/AWS/FF9900?labelColor=0d1117)
+![Docker](https://badgen.net/badge/DevOps/Docker/2496ED?labelColor=0d1117)
+![Kubernetes](https://badgen.net/badge/DevOps/Kubernetes/326CE5?labelColor=0d1117)
+![Linux](https://badgen.net/badge/OS/Linux/FCC624?labelColor=0d1117)
+![Git](https://badgen.net/badge/VCS/Git/F05032?labelColor=0d1117)
+![Postman](https://badgen.net/badge/API/Postman/FF6C37?labelColor=0d1117)
+
+</details>
+
+<hr>
+
+<details>
+<summary><b>Open Source Experiences</b></summary>
 
 <br />
 
-## GitHub Analytics
+<details>
+<summary><b>IET Project Team — SettleHub [Full-Stack Contributor]</b></summary>
+<br />
+Collaborating with the IET Project Team on <a href="https://github.com/IET-Project-Team/SettleHub"><b>SettleHub</b></a> — a full-stack relocation platform built with Java Spring Boot 3, Spring Security/JWT, React (Vite), and MySQL 8.
+</details>
+
+<!-- Add future open-source / internship / hackathon badges here:
+<details>
+<summary>Program Name [Role]</summary>
+<br />
+<img width="100%" src="YOUR_CERTIFICATE_OR_BADGE_IMAGE_URL" alt="Program Name" />
+</details>
+-->
+
+</details>
+
+<hr>
+
+### My GitHub &amp; GitRoll Stats
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img
+        src="https://github-readme-stats-plum-one-24.vercel.app/api/top-langs/?username=anshulchaudhari001&hide=html,css&layout=compact&theme=highcontrast"
+        alt="Top Languages"
+        width="100%"
+      />
+    </td>
+    <td width="50%" valign="top">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anshulchaudhari001&theme=github_dark&utcOffset=5.5"
+        alt="Productive Time (IST)"
+        width="100%"
+      />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img
+        src="https://github-readme-stats-plum-one-24.vercel.app/api?username=anshulchaudhari001&show_icons=true&include_all_commits=true&theme=highcontrast"
+        alt="GitHub Stats"
+        width="100%"
+      />
+    </td>
+    <td width="50%" valign="top">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshulchaudhari001&theme=github_dark"
+        alt="Profile Details"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="100%" align="center" valign="middle">
+      <a href="https://git.io/streak-stats">
+        <img src="https://streak-stats.demolab.com/?user=anshulchaudhari001&theme=highcontrast" alt="GitHub Streak" />
+      </a>
+    </td>
+    <!-- Once you create a GitRoll profile, change width="100%" above to width="50%" and uncomment below:
+    <td width="50%" align="center" valign="middle">
+      <a href="https://gitroll.io/profile/YOUR_GITROLL_ID" target="_blank">
+        <img src="https://gitroll.io/api/badges/profiles/v1/YOUR_GITROLL_ID?theme=dark" alt="GitRoll Profile Badge" />
+      </a>
+    </td>
+    -->
+  </tr>
+</table>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshulchaudhari001&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshulchaudhari001&theme=github">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshulchaudhari001&theme=github_dark" width="96%" alt="GitHub Contribution Overview" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anshulchaudhari001&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anshulchaudhari001&theme=github">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anshulchaudhari001&theme=github_dark" height="165" alt="GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anshulchaudhari001&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anshulchaudhari001&theme=github">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anshulchaudhari001&theme=github_dark" height="165" alt="Top Languages" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anshulchaudhari001&theme=github_dark&utcOffset=5.5">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anshulchaudhari001&theme=github&utcOffset=5.5">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anshulchaudhari001&theme=github_dark&utcOffset=5.5" height="165" alt="Productive Time (IST)" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/anshulchaudhari001" width="90%" alt="Contribution Heatmap" />
+  <img src="https://ghchart.rshah.org/58a6ff/anshulchaudhari001" alt="GitHub Contribution Heatmap" width="100%" />
 </p>
 
 <br />
