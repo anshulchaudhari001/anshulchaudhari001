@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,55:111827,100:162447&height=150&text=ANSHUL%20CHOUDHARI&fontSize=42&fontColor=f0f6fc&fontAlignY=40&desc=Full-Stack%20Developer%20%20%7C%20%20MERN%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot&descSize=16&descColor=8b949e&descAlignY=66" width="100%" alt="Anshul Choudhari — Full-Stack Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111d35,100:1f6feb&height=175&section=header&text=ANSHUL%20CHOUDHARI&fontSize=44&fontColor=f0f6fc&fontAlignY=38&animation=twinkling" width="100%" alt="Anshul Choudhari — Full-Stack Developer" />
+
+  <a href="https://github.com/anshulchaudhari001">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=580&height=34&lines=Full-Stack+Developer+%7C+MERN+%E2%80%A2+Java+%E2%80%A2+Spring+Boot;Building+SettleHub+%26+DevTrack;Exploring+AI%2C+Cloud+%26+System+Design" alt="Typing SVG" />
+  </a>
 
   <p>
     <a href="https://portfolio-coral-eight-79.vercel.app/" target="_blank"><img src="https://badgen.net/badge/Portfolio/Live/1f6feb?labelColor=0d1117" alt="Portfolio" /></a>&nbsp;
