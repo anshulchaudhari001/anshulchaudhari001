@@ -6,7 +6,7 @@
   </a>
 
   <p>
-    <a href="https://portfolio-coral-eight-79.vercel.app/" target="_blank"><img src="https://badgen.net/badge/Portfolio/Live/1f6feb?labelColor=0d1117" alt="Portfolio" /></a>&nbsp;
+    <a href="https://creative-developer-portfolio-sigma.vercel.app/" target="_blank"><img src="https://badgen.net/badge/Portfolio/Live/1f6feb?labelColor=0d1117" alt="Portfolio" /></a>&nbsp;
     <a href="https://drive.google.com/file/d/1-b1juHk3cy12xpc4FFQ-q__lMt8d-fRN/view?usp=sharing" target="_blank"><img src="https://badgen.net/badge/Resume/PDF/1f6feb?labelColor=0d1117" alt="Resume" /></a>&nbsp;
     <a href="https://www.linkedin.com/in/anshul-choudhari-aa1046230/" target="_blank"><img src="https://badgen.net/badge/LinkedIn/Connect/0A66C2?labelColor=0d1117" alt="LinkedIn" /></a>&nbsp;
     <a href="mailto:anshulchaudhari97@gmail.com"><img src="https://badgen.net/badge/Email/Contact/1f6feb?labelColor=0d1117" alt="Email" /></a>&nbsp;
@@ -45,7 +45,7 @@ Building **productivity tools**, **responsive web apps**, and **reliable backend
   </tr>
 </table>
 
-<sub><strong>More:</strong> <a href="https://github.com/anshulchaudhari001/Portfolio">Portfolio ↗</a> (<a href="https://portfolio-coral-eight-79.vercel.app/">Live</a>) · <a href="https://github.com/anshulchaudhari001/TRACKXIT-SOLUTION.">TRACKXIT ↗</a> · <a href="https://github.com/anshulchaudhari001/Tripziii">Tripziii ↗</a> · <a href="https://github.com/anshulchaudhari001?tab=repositories">All repos ↗</a></sub>
+<sub><strong>More:</strong> <a href="https://github.com/anshulchaudhari001/Portfolio">Portfolio ↗</a> (<a href="https://creative-developer-portfolio-sigma.vercel.app/">Live</a>) · <a href="https://github.com/anshulchaudhari001/TRACKXIT-SOLUTION.">TRACKXIT ↗</a> · <a href="https://github.com/anshulchaudhari001/Tripziii">Tripziii ↗</a> · <a href="https://github.com/anshulchaudhari001?tab=repositories">All repos ↗</a></sub>
 
 ### Tech Stack
 
